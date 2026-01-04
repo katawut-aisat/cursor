@@ -1,0 +1,57 @@
+# Cursor Rules สำหรับการใช้งาน Plan Templates
+
+## การอ้างอิง Plan Files
+
+เมื่อมีไฟล์ plan (*.md) ในโปรเจกต์:
+- ให้อ่านและทำความเข้าใจ plan ก่อนเริ่มงาน
+- ติดตาม progress และ update status อย่างสม่ำเสมอ
+- อ้างอิง plan เมื่อทำงานแต่ละ task
+- แจ้งเตือนถ้ามีความเสี่ยงที่ระบุไว้ใน plan เกิดขึ้น
+
+## การทำงานกับ Tasks
+
+เมื่อทำ task จาก plan:
+1. อ่าน task description และ dependencies
+2. ตรวจสอบไฟล์ที่เกี่ยวข้อง
+3. ดำเนินการตาม acceptance criteria
+4. Update task status (pending → in_progress → completed)
+5. Run tests หลังแก้ไขโค้ด
+6. Update progress tracking section
+
+## Code Quality Standards
+
+เมื่อเขียนโค้ดตาม plan:
+- ตรวจสอบ acceptance criteria ก่อนถือว่างานเสร็จ
+- Run linter และแก้ errors ทั้งหมด
+- เขียน tests ตาม testing plan
+- เพิ่ม comments สำหรับโค้ดที่ซับซ้อน
+- ปฏิบัติตาม best practices ของภาษา/framework ที่ใช้
+
+## Testing Requirements
+
+- เขียน tests ก่อนหรือพร้อมกับการแก้ไขโค้ด
+- ตรวจสอบว่า test coverage ตรงตาม target ใน plan
+- Run test suite ก่อน mark task เป็น completed
+- เพิ่ม integration/e2e tests สำหรับ critical features
+
+## Documentation
+
+- Update inline comments เมื่อเปลี่ยนโค้ด
+- Update README ถ้ามี breaking changes
+- เพิ่ม learnings ใน plan
+- Document decisions และ trade-offs
+
+## Risk Management
+
+เมื่อเจอปัญหา:
+1. ตรวจสอบ "Risks & Considerations" section ใน plan
+2. ดู mitigation strategies ที่เตรียมไว้
+3. Update status ถ้าเจอ blockers
+4. เพิ่ม learnings สำหรับอนาคต
+
+## Progress Updates
+
+- Update progress tracking หลังทำ task เสร็จแต่ละอัน
+- ใช้ emoji สำหรับ status: ✅ (completed), 🔄 (in progress), ⏸️ (blocked)
+- ระบุเวลาและ task ที่ทำเสร็จ
+- แจ้ง blockers และสาเหตุชัดเจน
